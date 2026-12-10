@@ -86,7 +86,7 @@ flutter:
           weight: 600
         - asset: assets/fonts/Inter_24pt-Bold.ttf
           weight: 700
-
+          style: italic
   #   - family: Trajan Pro
   #     fonts:
   #       - asset: fonts/TrajanPro.ttf
