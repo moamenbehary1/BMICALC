@@ -3,9 +3,14 @@
 A clean, responsive Flutter BMI (Body Mass Index) Calculator app built with custom reusable UI widgets, smooth dark-themed page transitions, and `flutter_screenutil` for adaptive sizing across devices.
 
 ## Screenshots
-
+- HOME SCREEN
 <!-- Add your screenshot of the Home & Result screens below -->
-![BMI Calculator Screens](assets/images/screenshots.png)
+- <img width="365" height="785" alt="image" src="https://github.com/user-attachments/assets/e72f006a-6d2c-4b57-af81-5fe8157a5ca9" />
+
+- RESULT SCREEN
+- <img width="364" height="788" alt="image copy" src="https://github.com/user-attachments/assets/52e44c69-ae1d-4bb1-8855-fe0eb2bf8627" />
+
+
 
 ## Features
 
